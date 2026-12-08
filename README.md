@@ -1,5 +1,5 @@
 # Exp2a-Program-to-Implement-Round-Robin-Scheduling
-# Experiment 2a: Round Robin (RR) CPU Scheduling Algorithm
+
 
 ## Aim
 
